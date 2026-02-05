@@ -1,0 +1,205 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Modern, minimal, premium e-commerce website for an Indian home décor & utility products brand, with full product catalog, cart/checkout (online payments + COD), order tracking, SEO, WhatsApp and Instagram integrations, and key marketing/support pages.",
+  "architectural_notes": [
+    "Online payments to be enabled via Stripe.",
+    "Mobile-friendly (responsive) design is required."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-the-core-site-pages-with-a-clean-minimal-premium-ui-for-a-home-d-cor-utility-products-brand-home-hero-banner-featured-products-trust-badges-shop-products-grid-filters-product-detail-images-price-description-benefits-reviews-about-us-brand-story-quality-promise-contact-us-form-whatsapp-button-email-and-faq",
+      "title": "Create the core site pages with a clean, minimal, premium UI for a home décor & utility products brand: Home (hero banner, featured products, trust badges), Shop/Products (grid + filters), Product Detail (images, price, description, benefits, reviews), About Us (brand story + quality promise), Contact Us (form + WhatsApp button + email), and FAQ.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-shop-and-product-detail-page-data-flow-using-react-query-load-products-from-the-backend-apply-filters-and-use-seo-friendly-urls-for-product-pages-e-g-products-slug",
+      "title": "Build the Shop and Product Detail page data flow using React Query: load products from the backend, apply filters, and use SEO-friendly URLs for product pages (e.g., /products/:slug).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-cart-functionality-with-add-to-cart-and-buy-now-flows-users-can-adjust-quantities-remove-items-view-cart-totals-and-proceed-to-checkout-from-either-the-cart-or-a-buy-now-action-on-a-product-page",
+      "title": "Implement cart functionality with Add to Cart and Buy Now flows: users can adjust quantities, remove items, view cart totals, and proceed to checkout from either the cart or a Buy Now action on a product page.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-secure-checkout-ui-supporting-both-cash-on-delivery-and-online-card-payments-via-stripe-checkout-collects-shipping-contact-details-lets-the-user-select-payment-method-cod-or-stripe-and-confirms-order-placement-with-a-success-page-showing-the-order-id-and-next-steps",
+      "title": "Implement secure checkout UI supporting both Cash on Delivery and online card payments via Stripe: checkout collects shipping/contact details, lets the user select payment method (COD or Stripe), and confirms order placement with a success page showing the order ID and next steps.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-order-tracking-page-where-customers-can-enter-their-order-id-to-view-the-current-status-and-key-order-details-items-totals-and-latest-status-update",
+      "title": "Add an Order Tracking page where customers can enter their order ID to view the current status and key order details (items, totals, and latest status update).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-customer-reviews-feature-for-products-show-existing-reviews-on-the-product-detail-page-and-allow-users-to-submit-a-review-rating-short-text-store-and-retrieve-reviews-from-the-backend",
+      "title": "Implement a customer reviews feature for products: show existing reviews on the product detail page and allow users to submit a review (rating + short text). Store and retrieve reviews from the backend.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-whatsapp-contact-integration-a-prominent-whatsapp-button-on-contact-us-and-a-floating-whatsapp-chat-shortcut-site-wide-that-opens-a-whatsapp-chat-link-wa-me-with-a-pre-filled-message",
+      "title": "Add WhatsApp contact integration: a prominent WhatsApp button on Contact Us and a floating WhatsApp chat shortcut site-wide that opens a WhatsApp chat link (wa.me) with a pre-filled message.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-instagram-product-showcase-section-on-the-home-page-that-displays-a-small-gallery-and-links-to-the-brand-s-instagram-profile-without-requiring-instagram-apis",
+      "title": "Add an Instagram product showcase section on the Home page that displays a small gallery and links to the brand’s Instagram profile (without requiring Instagram APIs).",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-seo-and-performance-basics-seo-friendly-page-structure-and-metadata-clean-urls-keyword-focused-headings-for-core-product-terms-e-g-metal-wall-hook-decorative-wall-hook-home-d-cor-hooks-optimized-images-and-fast-loading-responsive-layouts",
+      "title": "Apply SEO and performance basics: SEO-friendly page structure and metadata, clean URLs, keyword-focused headings for core product terms (e.g., “Metal Wall Hook”, “Decorative Wall Hook”, “Home Décor Hooks”), optimized images, and fast-loading responsive layouts.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-all-user-facing-copy-in-the-app-uses-a-simple-trustworthy-sales-focused-tone-and-is-written-in-english-no-hinglish",
+      "title": "Ensure all user-facing copy in the app uses a simple, trustworthy, sales-focused tone and is written in English (no Hinglish).",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-product-data-model-and-apis-to-support-multiple-product-images-per-product-use-all-4-uploaded-images-for-this-product-while-keeping-shop-cards-using-a-single-primary-image",
+      "title": "Update the product data model and APIs to support multiple product images per product (use all 4 uploaded images for this product), while keeping Shop cards using a single primary image.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-4-uploaded-images-as-frontend-static-assets-and-wire-them-to-the-new-product-listing-so-the-images-load-reliably-in-the-shop-grid-and-product-detail-page",
+      "title": "Add the 4 uploaded images as frontend static assets and wire them to the new product listing so the images load reliably in the Shop grid and Product Detail page.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create core site pages: Home, Shop/Products, Product Detail, About Us, Contact Us, FAQ with clean minimal premium design (white/light background with gold/black accents)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Implement product catalog with grid layout and filters, and product detail content (images, price, description, benefits)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Add cart and 'Buy Now' flow with secure checkout supporting online payments (Stripe) and Cash on Delivery",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Add order tracking feature for customers",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Add customer reviews section",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Integrate WhatsApp (chat button/contact)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Integrate Instagram product showcase section",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Apply SEO requirements: SEO-friendly URLs, target product keywords (e.g., Metal Wall Hook), and fast loading speed",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Write content in simple, trustworthy, sales-focused tone with mix of English + easy Hindi (Hinglish)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Implement a product catalog data model and API in the Motoko backend to support listing products, filtering (at minimum by category and price range), and retrieving a product by an SEO-friendly slug for the product detail page.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Create an order system in the Motoko backend: create orders from a checkout request, generate a customer-facing order ID, store order status history, and provide an order lookup endpoint for tracking.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Add the provided product “Azure & Gold Leaf Wall Hook” (price 349) to the product catalog with its description and uploaded images, and publish it on the live site.",
+      "reqIds": [],
+      "status": "in_progress"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Provide the user full admin access/workflow to manage the website: update logo/images/content and manage products (add/edit/remove).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-17",
+      "summary": "Add a new product to the backend product catalog for “Azure & Gold Leaf Wall Hook – Premium Decorative Metal Hook” (price 349) using the provided description, and ensure it is available via getAllProducts() and getProductBySlug() immediately after deployment.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Premium home décor e-commerce site with online checkout (Stripe) + COD",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

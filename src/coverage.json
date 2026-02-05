@@ -1,0 +1,71 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-05T21:15:40.602Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 3,
+    "implemented": 2,
+    "items": [
+      {
+        "id": "REQ-13",
+        "summary": "Add a new product to the backend product catalog for “Azure & Gold Leaf Wall Hook – Premium Decorative Metal Hook” (price 349) using the provided description, and ensure it is available via getAllProducts() and getProductBySlug() immediately after deployment.",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-14",
+        "summary": "Update the product data model and APIs to support multiple product images per product (use all 4 uploaded images for this product), while keeping Shop cards using a single primary image.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/products/ProductCard.tsx",
+          "frontend/src/pages/ProductDetailPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/products/ProductCard.tsx",
+          "frontend/src/pages/ProductDetailPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-15",
+        "summary": "Add the 4 uploaded images as frontend static assets and wire them to the new product listing so the images load reliably in the Shop grid and Product Detail page.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/assets/products/azure-gold-leaf-wall-hook/Picsart_26-02-06_01-49-11-983.png",
+          "frontend/public/assets/products/azure-gold-leaf-wall-hook/file_00000000e13c7208aafe6899d21a423e.png",
+          "frontend/public/assets/products/azure-gold-leaf-wall-hook/file_00000000f6847208a81b96c4ddf22971.png",
+          "frontend/public/assets/products/azure-gold-leaf-wall-hook/file_00000000fd2c720b9d8c2db3d7a269cf.png",
+          "frontend/src/pages/ProductDetailPage.tsx",
+          "frontend/src/components/products/ProductCard.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/ProductDetailPage.tsx",
+          "frontend/src/components/products/ProductCard.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/main.mo",
+    "backend/migration.mo",
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/backend.d.ts",
+    "frontend/src/backend.ts",
+    "frontend/src/components/products/ProductCard.tsx",
+    "frontend/src/declarations/backend.did.d.ts",
+    "frontend/src/declarations/backend.did.js",
+    "frontend/src/pages/ProductDetailPage.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

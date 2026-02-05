@@ -1,2 +1,3 @@
-# premium-home-d-cor-e-commerce-site-with-online-checkout-stripe-cod
-Exported from Caffeine project: Premium home décor e-commerce site with online checkout (Stripe) + COD
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

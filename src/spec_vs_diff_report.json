@@ -1,0 +1,35 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-05T21:15:40.599Z",
+  "summary": "Backend Product model was extended with an imageUrls array and frontend was updated to use a primary image for cards and a selectable multi-image gallery on the product detail page. A new product entry for the Azure & Gold Leaf Wall Hook was added to the backend catalog. However, the 4 uploaded images are not shown as added under frontend/public/assets (or any subfolder) and the product image paths currently reference /media/*.webp, which is not evidenced as existing static assets in the diff.",
+  "missing_requirements": [
+    {
+      "id": "REQ-15",
+      "requirement": "Add the 4 uploaded images as frontend static assets and wire them to the new product listing so the images load reliably in the Shop grid and Product Detail page.",
+      "reason": "The diff does not show any new image files committed under frontend/public/assets (or a subfolder). The product’s imageUrl/imageUrls reference \"/media/*.webp\" paths instead of assets under frontend/public/assets, and no corresponding frontend public asset additions are evidenced.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Added a Motoko migration module (backend/migration.mo) and wired actor syntax to include migration run.",
+      "reason": "The BuildRequest did not ask for a migration system or additional backend module; it only required updating the product model/APIs and adding a new product. This is additional functionality not explicitly requested.",
+      "evidence": [
+        "backend/migration.mo",
+        "backend/main.mo"
+      ]
+    }
+  ],
+  "confidence": 0.72,
+  "changed_files": [
+    "backend/main.mo",
+    "backend/migration.mo",
+    "frontend-file-summaries.txt",
+    "frontend/src/components/products/ProductCard.tsx",
+    "frontend/src/pages/ProductDetailPage.tsx",
+    "project_state.json"
+  ]
+}

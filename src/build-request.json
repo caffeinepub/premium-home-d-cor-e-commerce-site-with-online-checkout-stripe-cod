@@ -1,0 +1,78 @@
+{
+  "kind": "build_request",
+  "title": "Publish “Azure & Gold Leaf Wall Hook” product listing using the 4 uploaded images",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-13",
+      "text": "Add a new product to the backend product catalog for “Azure & Gold Leaf Wall Hook – Premium Decorative Metal Hook” (price 349) using the provided description, and ensure it is available via getAllProducts() and getProductBySlug() immediately after deployment.",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "recent-messages"
+        ],
+        "quotes": [
+          "Listing this Product- 𝐀𝐳𝐮𝐫𝐞 & 𝐆𝐨𝐥𝐝 𝐋𝐞𝐚𝐟 𝐖𝐚𝐥𝐥 𝐇𝐨𝐨𝐤 – 𝐏𝐫𝐞𝐦𝐢𝐮𝐦 𝐃𝐞𝐜𝐨𝐫𝐚𝐭𝐢𝐯𝐞 𝐌𝐞𝐭𝐚𝐥 𝐇𝐨𝐨𝐤",
+          "Price- 349",
+          "Yes, list it now"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Calling getAllProducts() returns a product entry for the new item after deployment",
+        "Calling getProductBySlug() with the chosen slug returns the new product",
+        "The stored product uses English-only copy (no emojis / decorative unicode)"
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "text": "Update the product data model and APIs to support multiple product images per product (use all 4 uploaded images for this product), while keeping Shop cards using a single primary image.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "recent-messages"
+        ],
+        "quotes": [
+          "These images are shown below. When the user refers to \"this/these uploaded images\", they are referring to these files.",
+          "Yes, list it now"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend Product type supports multiple image URLs and returns them through product queries",
+        "Shop product grid cards render a single primary image without layout regressions",
+        "Product detail page can display and switch between multiple images for the product"
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "text": "Add the 4 uploaded images as frontend static assets and wire them to the new product listing so the images load reliably in the Shop grid and Product Detail page.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "recent-messages"
+        ],
+        "quotes": [
+          "The user has uploaded 4 image(s): Picsart_26-02-06_01-49-11-983.png, file_00000000e13c7208aafe6899d21a423e.png, file_00000000f6847208a81b96c4ddf22971.png, file_00000000fd2c720b9d8c2db3d7a269cf.png."
+        ]
+      },
+      "acceptanceCriteria": [
+        "All 4 images are committed under frontend/public/assets/ (or a subfolder) and referenced by URL paths from the product data",
+        "Product detail page shows all 4 images for the new product without broken-image fallbacks",
+        "The Shop grid shows the new product with its primary image and price ₹349"
+      ]
+    }
+  ],
+  "constraints": [
+    "Backend must remain a single Motoko actor in backend/main.mo",
+    "Do not edit files under frontend/src/components/ui or other frontend immutable paths listed in SYSTEM_CONTEXT",
+    "Use English for all user-facing text (no Hinglish)"
+  ],
+  "nonGoals": [
+    "Building a full admin dashboard / self-service CMS for managing products, logo, and site content",
+    "Changing Stripe configuration or checkout behavior",
+    "Rewriting existing site pages or overall design theme"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

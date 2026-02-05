@@ -1,0 +1,68 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Publish Azure & Gold Leaf Wall Hook listing with multi-image support (frontend)",
+  "requirements": [
+    {
+      "id": "REQ-14",
+      "summary": "Update Shop cards and Product Detail UI to support multiple product images while preserving a single primary image in the product grid.",
+      "acceptanceCriteria": [
+        "Shop product grid cards render a single primary image without layout regressions",
+        "Product detail page can display and switch between multiple images for the product"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/products/ProductCard.tsx",
+          "operation": "modify",
+          "description": "Render a single primary image for the card using the existing ProductImage component; prefer product.imageUrls[0] when available, otherwise fall back to product.imageUrl to maintain backward compatibility."
+        },
+        {
+          "path": "frontend/src/pages/ProductDetailPage.tsx",
+          "operation": "modify",
+          "description": "Add a simple image gallery: use product.imageUrls (falling back to [product.imageUrl]) to render thumbnails and allow selecting the active image, while keeping existing layout and add-to-cart/buy-now behavior."
+        }
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "summary": "Add the 4 uploaded images as static assets and wire them to the new product listing so Shop grid and Product Detail load reliably.",
+      "acceptanceCriteria": [
+        "All 4 images are committed under frontend/public/assets/ (or a subfolder) and referenced by URL paths from the product data",
+        "Product detail page shows all 4 images for the new product without broken-image fallbacks",
+        "The Shop grid shows the new product with its primary image and price ₹349"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/products/azure-gold-leaf-wall-hook/Picsart_26-02-06_01-49-11-983.png",
+          "operation": "create",
+          "description": "Add uploaded image as a static asset for the Azure & Gold Leaf Wall Hook product."
+        },
+        {
+          "path": "frontend/public/assets/products/azure-gold-leaf-wall-hook/file_00000000e13c7208aafe6899d21a423e.png",
+          "operation": "create",
+          "description": "Add uploaded image as a static asset for the Azure & Gold Leaf Wall Hook product."
+        },
+        {
+          "path": "frontend/public/assets/products/azure-gold-leaf-wall-hook/file_00000000f6847208a81b96c4ddf22971.png",
+          "operation": "create",
+          "description": "Add uploaded image as a static asset for the Azure & Gold Leaf Wall Hook product."
+        },
+        {
+          "path": "frontend/public/assets/products/azure-gold-leaf-wall-hook/file_00000000fd2c720b9d8c2db3d7a269cf.png",
+          "operation": "create",
+          "description": "Add uploaded image as a static asset for the Azure & Gold Leaf Wall Hook product."
+        },
+        {
+          "path": "frontend/src/pages/ProductDetailPage.tsx",
+          "operation": "modify",
+          "description": "Ensure the detail-page gallery uses the product-provided image URL list (which should point at the new static asset paths) so all 4 images render and can be selected without broken-image fallbacks."
+        },
+        {
+          "path": "frontend/src/components/products/ProductCard.tsx",
+          "operation": "modify",
+          "description": "Ensure the product card uses the product's primary image URL (imageUrls[0] preferred) so the Shop grid shows the new product with its primary image reliably."
+        }
+      ]
+    }
+  ]
+}

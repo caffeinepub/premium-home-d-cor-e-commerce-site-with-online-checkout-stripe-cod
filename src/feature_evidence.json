@@ -1,0 +1,49 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-product-data-model-and-apis-to-support-multiple-product-images-per-product-use-all-4-uploaded-images-for-this-product-while-keeping-shop-cards-using-a-single-primary-image",
+      "featureTitle": "Update the product data model and APIs to support multiple product images per product (use all 4 uploaded images for this product), while keeping Shop cards using a single primary image.",
+      "files": [
+        "frontend/src/components/products/ProductCard.tsx",
+        "frontend/src/pages/ProductDetailPage.tsx"
+      ],
+      "components": [
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0",
+        "authorization@4.0.0"
+      ],
+      "testIds": [
+        "REQ-14"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-the-4-uploaded-images-as-frontend-static-assets-and-wire-them-to-the-new-product-listing-so-the-images-load-reliably-in-the-shop-grid-and-product-detail-page",
+      "featureTitle": "Add the 4 uploaded images as frontend static assets and wire them to the new product listing so the images load reliably in the Shop grid and Product Detail page.",
+      "files": [
+        "frontend/src/components/products/ProductCard.tsx",
+        "frontend/src/pages/ProductDetailPage.tsx"
+      ],
+      "components": [
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0",
+        "authorization@4.0.0"
+      ],
+      "testIds": [
+        "REQ-15"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
